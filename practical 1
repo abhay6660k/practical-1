@@ -1,0 +1,56 @@
+
+#!/bin/bash
+
+FILE="address.txt"
+touch "$FILE"
+
+while true
+do
+    echo "----- ADDRESS BOOK -----"
+    echo "1. Create"
+    echo "2. View"
+    echo "3. Insert"
+    echo "4. Delete"
+    echo "5. Modify"
+    echo "6. Exit"
+
+    read -p "Enter choice: " ch
+
+    case $ch in
+    1)
+        > "$FILE"
+        echo "Address book created"
+        ;;
+    2)
+        cat "$FILE"
+        ;;
+    3)
+        read -p "Enter ID: " id
+        read -p "Enter Name: " name
+        read -p "Enter Phone: " phone
+        echo "$id $name $phone" >> "$FILE"
+        echo "Record inserted"
+        ;;
+    4)
+        read -p "Enter ID to delete: " id
+        grep -v "^$id " "$FILE" > temp.txt
+        mv temp.txt "$FILE"
+        echo "Record deleted"
+        ;;
+    5)
+        read -p "Enter ID to modify: " id
+        grep -v "^$id " "$FILE" > temp.txt
+        mv temp.txt "$FILE"
+        read -p "Enter New Name: " name
+        read -p "Enter New Phone: " phone
+        echo "$id $name $phone" >> "$FILE"
+        echo "Record modified"
+        ;;
+    6)
+        exit
+        ;;
+    *)
+        echo "Invalid choice"
+        ;;
+    esac
+done
