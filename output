@@ -1,0 +1,101 @@
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 1
+Address book created
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 3
+Enter ID: 100
+Enter Name: abhay
+Enter Phone: 8686898998
+Record inserted
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 2
+100 abhay 8686898998
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 3
+Enter ID: 101
+Enter Name: jayesh
+Enter Phone: 896989699
+Record inserted
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 2
+100 abhay 8686898998
+101 jayesh 896989699
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 5
+Enter ID to modify: 100
+Enter New Name: soham
+Enter New Phone: 877554455 
+Record modified
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 2
+101 jayesh 896989699
+100 soham 877554455
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 4
+Enter ID to delete: 100
+Record deleted
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice: 2
+101 jayesh 896989699
+----- ADDRESS BOOK -----
+1. Create
+2. View
+3. Insert
+4. Delete
+5. Modify
+6. Exit
+Enter choice:
